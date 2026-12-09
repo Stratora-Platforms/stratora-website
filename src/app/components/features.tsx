@@ -63,7 +63,7 @@ const FEATURES: Feature[] = [
   },
   {
     title: "Syslog Destinations",
-    body: "Stream every Stratora event to your SIEM in real time. Supports Splunk, Elastic, Graylog, and any RFC-compliant syslog receiver.",
+    body: "Stream Stratora's audit and alert events to your SIEM in real time. Supports Splunk, Elastic, Graylog, and any RFC-compliant syslog receiver.",
   },
 ];
 
