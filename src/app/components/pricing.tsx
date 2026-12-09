@@ -22,7 +22,7 @@ const PRO_ANNUAL_LINK = "https://buy.stripe.com/4gM3cx0jTe28gyC2OYefC04";
 const PLATFORM_FEATURES = [
   "Full platform — dashboards, alerting, collectors & agents",
   "RBAC with local accounts",
-  "LDAP / Active Directory authentication",
+  "Active Directory and LDAP sign-in (group-to-role mapping on Active Directory)",
   "OIDC / Microsoft Entra ID SSO",
   "Email, Slack, Teams & webhook alerting",
   "SMS & Voice alerting via your own Twilio account (US-cell SMS requires A2P 10DLC registration)",

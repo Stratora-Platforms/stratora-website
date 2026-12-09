@@ -39,7 +39,7 @@ const PARAS: Para[] = [
   {
     lead: "License validation is fully offline.",
     body:
-      "The Ed25519-signed license file is verified against a public key embedded in the binary — no internet connection, no version-check, no telemetry.",
+      "The Ed25519-signed license file is verified against a public key embedded in the binary — no internet connection, no telemetry.",
   },
   {
     lead: "Built for the person on call at 2AM — not the person presenting dashboards in a meeting.",
@@ -48,7 +48,7 @@ const PARAS: Para[] = [
   {
     lead: "Procurement-ready out of the box.",
     body:
-      "Full audit trail, real-time SIEM forwarding for every Stratora event, RBAC with LDAP/AD and OIDC SSO — without a separate compliance project.",
+      "An audit log of sign-ins and changes, real-time SIEM forwarding, RBAC with LDAP/AD and OIDC SSO — without a separate compliance project.",
   },
 ];
 

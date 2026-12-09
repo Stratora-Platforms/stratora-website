@@ -42,15 +42,15 @@ const STATEMENTS: Statement[] = [
     anchor: [409, 232],
   },
   {
-    lead: "No telemetry, no version-check, no auto-update.",
-    body: "No analytics SDK, no telemetry endpoint, no auto-update check. The platform does not initiate outbound connections except to the integrations you explicitly configure (Twilio, Slack/Teams webhooks, OIDC IdP, SMTP relay).",
+    lead: "No telemetry, no auto-update.",
+    body: "No analytics SDK and no telemetry. Besides the integrations you configure, the server checks GitHub for new releases (start-up and hourly), fetches OpenStreetMap tiles through its web server, and sends site address lookups to a public geocoding service (which can be turned off).",
     side: "right",
     // the blocked link up to the vendor cloud
     anchor: [600, 128],
   },
   {
     lead: "Audit trail with SIEM export.",
-    body: "Every user and system action — sign-ins, configuration changes, alert acknowledgments, license operations — is recorded in an audit log. Events stream in real time to your SIEM over UDP, TCP, or TLS, with multi-destination fan-out and per-destination health monitoring. Compatible with Splunk, Elastic, Graylog, and any RFC-compliant syslog receiver.",
+    body: "Sign-ins, configuration changes, alert actions, and license operations are recorded in an audit log. Events stream in real time to your SIEM over UDP, TCP, or TLS, with multi-destination fan-out and per-destination health monitoring. Compatible with Splunk, Elastic, Graylog, and any RFC-compliant syslog receiver.",
     side: "right",
     // SIEM, Level 4
     anchor: [730, 244],
@@ -64,7 +64,7 @@ const STATEMENTS: Statement[] = [
   },
   {
     lead: "Air-gap capable.",
-    body: "Core monitoring, alerting via on-prem SMTP, and LDAP/AD authentication run fully disconnected. Optional cloud-dependent channels (Twilio SMS/voice, Slack, Teams webhooks, cloud OIDC) can be enabled at your discretion when external network access is available.",
+    body: "Core monitoring, alerting via on-prem SMTP, and LDAP/AD authentication run fully disconnected; world map tiles and address lookup need internet access. Optional cloud-dependent channels (Twilio SMS/voice, Slack, Teams webhooks, cloud OIDC) can be enabled at your discretion when external network access is available.",
     side: "right",
     // the OT cell, Levels 2-0
     anchor: [760, 630],
@@ -264,7 +264,7 @@ function Diagram() {
       <rect x="512" y="450" width="176" height="48" rx="9" fill="#14141d" stroke="#22c55e" strokeWidth="1.3" />
       <Glyph name="collector" x={524} y={462} colour="#4ade80" size={24} />
       <text x="556" y="470" fontSize="10.5" fill="#c9c9d4">Stratora collector</text>
-      <text x="556" y="486" fontSize="8.5" fill="#4ade80">SNMP · ping · agent telemetry</text>
+      <text x="556" y="486" fontSize="8.5" fill="#4ade80">SNMP · ping</text>
       <path className="sc-flow" d="M600 450 L600 404" stroke="#22c55e" strokeWidth="1.6" fill="none" />
 
       {/* Levels 2-0 — the OT cell */}
@@ -321,10 +321,12 @@ function Diagram() {
       <text x="822" y="682" fontSize="9" fill="#6b6b78" textAnchor="end">L0</text>
 
       {/* ---- Optional outbound integrations, below the boundary ---- */}
-      <path d="M600 732 L600 756" stroke="#ff9818" strokeOpacity=".7" strokeWidth="1.5" strokeDasharray="3 5" />
-      <rect x="440" y="756" width="320" height="50" rx="13" fill="rgba(255,152,24,.04)" stroke="rgba(255,152,24,.55)" strokeDasharray="4 5" />
-      <text x="600" y="777" fontSize="11.5" fill="#ffb04d" textAnchor="middle">Twilio, Slack, Teams, cloud OIDC</text>
-      <text x="600" y="794" fontSize="10.5" fill="#9d9da8" textAnchor="middle">only if you enable them</text>
+      <path d="M600 732 L600 744" stroke="#ff9818" strokeOpacity=".7" strokeWidth="1.5" strokeDasharray="3 5" />
+      <rect x="420" y="744" width="360" height="74" rx="13" fill="rgba(255,152,24,.04)" stroke="rgba(255,152,24,.55)" strokeDasharray="4 5" />
+      <text x="600" y="762" fontSize="11.5" fill="#ffb04d" textAnchor="middle">Twilio, Slack, Teams, cloud OIDC</text>
+      <text x="600" y="777" fontSize="10.5" fill="#9d9da8" textAnchor="middle">only if you enable them</text>
+      <text x="600" y="795" fontSize="9.5" fill="#9d9da8" textAnchor="middle">On by default: GitHub release check, map tiles,</text>
+      <text x="600" y="809" fontSize="9.5" fill="#9d9da8" textAnchor="middle">address lookup (the lookup can be turned off)</text>
     </svg>
   );
 }
@@ -420,7 +422,7 @@ export function SecurityCompliance() {
         >
           <h2 className="mb-4 text-3xl md:text-5xl tracking-tight">Designed for sensitive environments</h2>
           <p className="text-lg text-muted-foreground">
-            On-prem deployment, offline licensing, full audit forwarding — for teams who need to know
+            On-prem deployment, offline licensing, audit log forwarding — for teams who need to know
             exactly where their monitoring data lives and who can see it.
           </p>
         </motion.div>
@@ -456,8 +458,8 @@ export function SecurityCompliance() {
         </div>
 
         <p className="mx-auto mt-14 max-w-3xl text-center text-sm text-muted-foreground">
-          Stratora's audit pipeline supports SOC 2, HIPAA, and PCI-DSS retention requirements as part
-          of a broader compliance program.
+          Configurable data retention and real-time SIEM forwarding help meet SOC 2, HIPAA, and PCI-DSS
+          retention requirements as part of a broader compliance program.
         </p>
       </div>
     </section>

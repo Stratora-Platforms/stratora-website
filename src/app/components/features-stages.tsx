@@ -72,7 +72,7 @@ function Collectors() {
         </span>
       ))}
       <span style={{ position: "absolute", left: 496, top: 262, fontSize: 11.5, color: "#9d9da8" }}>
-        SNMP · ping · HTTP/HTTPS · agent telemetry
+        SNMP · ping · HTTP/HTTPS
       </span>
     </div>
   );
@@ -116,9 +116,9 @@ function Agents() {
 /* ----------------------------------------------------------- 2 templates -- */
 function Templates() {
   const matches: [string, string, string][] = [
-    ["NYC-CORE-SW01", "Cisco Catalyst", "Switch template"],
+    ["NYC-CORE-SW01", "Cisco SG300", "Switch template"],
     ["NYC-FW-01", "Palo Alto PA-440", "Firewall template"],
-    ["NYC-AP-11", "Ubiquiti U6", "Access point template"],
+    ["NYC-AP-11", "Aruba AP", "Access point template"],
     ["NYC-NAS-01", "Synology DS", "NAS template"],
     ["NYC-ESX-01", "VMware ESXi", "Hypervisor template"],
     ["status.haldengroup.example", "HTTPS endpoint", "Web service check"],
@@ -753,7 +753,7 @@ function Rbac() {
             {idp}
           </div>
         ))}
-        <span style={{ fontSize: 11.5, color: "#7b7b88", lineHeight: 1.5 }}>Group-to-role mapping · no credentials stored</span>
+        <span style={{ fontSize: 11.5, color: "#7b7b88", lineHeight: 1.5 }}>Group-to-role mapping on Active Directory and OIDC · no IdP passwords stored</span>
       </div>
     </div>
   );

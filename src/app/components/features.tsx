@@ -23,7 +23,7 @@ type Feature = { title: string; body: string };
 const FEATURES: Feature[] = [
   {
     title: "Distributed collectors for segmented networks",
-    body: "Deploy Stratora collectors into segmented IT and OT zones with automatic config generation. Day-1 protocols: SNMP, ping, HTTP/HTTPS, and agent telemetry — protocol-agnostic monitoring of OT-zone infrastructure (managed switches, HMIs, historians). OT-specific protocols and vendor templates on the roadmap.",
+    body: "Deploy Stratora collectors into segmented IT and OT zones with automatic config generation. Day-1 protocols: SNMP, ping, and HTTP/HTTPS — protocol-agnostic monitoring of OT-zone infrastructure (managed switches, HMIs, historians). OT-specific protocols are not supported today.",
   },
   {
     title: "Windows & Linux agents",
@@ -55,15 +55,15 @@ const FEATURES: Feature[] = [
   },
   {
     title: "Alerting + maintenance mode",
-    body: "Notify the right people via email, Microsoft Teams, Slack, SMS, and phone call. Two-way acknowledgment on email, Teams, and SMS; voice calls deliver spoken alert details. Add escalation chains, mute, and maintenance-aware suppression.",
+    body: "Notify the right people via email, Microsoft Teams, Slack, SMS, and phone call. Acknowledge by SMS reply (Twilio in bidirectional or polling mode), or from the link in email and Teams when the server's external address is set; voice calls deliver spoken alert details. Add escalation chains, mute, and maintenance-aware suppression.",
   },
   {
     title: "RBAC + LDAP/OIDC SSO authentication",
-    body: "Built-in role-based access control with local accounts and identity provider pass-through (Active Directory, LDAP, Entra ID, and any OIDC-compliant provider), including group-to-role mapping. No credentials stored.",
+    body: "Built-in role-based access control with local accounts and identity provider pass-through (Active Directory, LDAP, Entra ID, and any OIDC-compliant provider). Group-to-role mapping works with Active Directory and OIDC; users from other LDAP directories sign in as Viewers. Identity provider passwords are never stored.",
   },
   {
     title: "Syslog Destinations",
-    body: "Stream every Stratora event to your SIEM in real time. Supports Splunk, Elastic, Graylog, and any RFC-compliant syslog receiver.",
+    body: "Stream Stratora's audit and alert events to your SIEM in real time. Supports Splunk, Elastic, Graylog, and any RFC-compliant syslog receiver.",
   },
 ];
 
