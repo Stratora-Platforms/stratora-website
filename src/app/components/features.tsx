@@ -59,7 +59,7 @@ const FEATURES: Feature[] = [
   },
   {
     title: "RBAC + LDAP/OIDC SSO authentication",
-    body: "Built-in role-based access control with local accounts and identity provider pass-through (Active Directory, LDAP, Entra ID, and any OIDC-compliant provider), including group-to-role mapping. No credentials stored.",
+    body: "Built-in role-based access control with local accounts and identity provider pass-through (Active Directory, LDAP, Entra ID, and any OIDC-compliant provider). Group-to-role mapping works with Active Directory and OIDC; users from other LDAP directories sign in as Viewers. Identity provider passwords are never stored.",
   },
   {
     title: "Syslog Destinations",

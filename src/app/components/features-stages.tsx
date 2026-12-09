@@ -753,7 +753,7 @@ function Rbac() {
             {idp}
           </div>
         ))}
-        <span style={{ fontSize: 11.5, color: "#7b7b88", lineHeight: 1.5 }}>Group-to-role mapping · no credentials stored</span>
+        <span style={{ fontSize: 11.5, color: "#7b7b88", lineHeight: 1.5 }}>Group-to-role mapping on Active Directory and OIDC · no IdP passwords stored</span>
       </div>
     </div>
   );
