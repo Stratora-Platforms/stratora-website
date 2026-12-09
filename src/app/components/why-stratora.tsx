@@ -48,7 +48,7 @@ const PARAS: Para[] = [
   {
     lead: "Procurement-ready out of the box.",
     body:
-      "Full audit trail, real-time SIEM forwarding for every Stratora event, RBAC with LDAP/AD and OIDC SSO — without a separate compliance project.",
+      "An audit log of sign-ins and changes, real-time SIEM forwarding, RBAC with LDAP/AD and OIDC SSO — without a separate compliance project.",
   },
 ];
 

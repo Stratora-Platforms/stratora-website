@@ -50,7 +50,7 @@ const STATEMENTS: Statement[] = [
   },
   {
     lead: "Audit trail with SIEM export.",
-    body: "Every user and system action — sign-ins, configuration changes, alert acknowledgments, license operations — is recorded in an audit log. Events stream in real time to your SIEM over UDP, TCP, or TLS, with multi-destination fan-out and per-destination health monitoring. Compatible with Splunk, Elastic, Graylog, and any RFC-compliant syslog receiver.",
+    body: "Sign-ins, configuration changes, alert actions, and license operations are recorded in an audit log. Events stream in real time to your SIEM over UDP, TCP, or TLS, with multi-destination fan-out and per-destination health monitoring. Compatible with Splunk, Elastic, Graylog, and any RFC-compliant syslog receiver.",
     side: "right",
     // SIEM, Level 4
     anchor: [730, 244],
@@ -420,7 +420,7 @@ export function SecurityCompliance() {
         >
           <h2 className="mb-4 text-3xl md:text-5xl tracking-tight">Designed for sensitive environments</h2>
           <p className="text-lg text-muted-foreground">
-            On-prem deployment, offline licensing, full audit forwarding — for teams who need to know
+            On-prem deployment, offline licensing, audit log forwarding — for teams who need to know
             exactly where their monitoring data lives and who can see it.
           </p>
         </motion.div>
