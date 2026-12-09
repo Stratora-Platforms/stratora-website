@@ -43,7 +43,7 @@ const STATEMENTS: Statement[] = [
   },
   {
     lead: "No telemetry, no auto-update.",
-    body: "No analytics SDK and no telemetry endpoint. The server connects out to the integrations you configure (Twilio, Slack/Teams webhooks, OIDC IdP, SMTP relay) and for three things of its own: a check of GitHub for new Stratora releases at start-up and hourly, OpenStreetMap map tiles fetched through the Stratora web server, and site address lookups sent to a public geocoding service, which you can turn off in settings.",
+    body: "No analytics SDK and no telemetry. Besides the integrations you configure, the server checks GitHub for new releases (start-up and hourly), fetches OpenStreetMap tiles through its web server, and sends site address lookups to a public geocoding service (which can be turned off).",
     side: "right",
     // the blocked link up to the vendor cloud
     anchor: [600, 128],
@@ -64,7 +64,7 @@ const STATEMENTS: Statement[] = [
   },
   {
     lead: "Air-gap capable.",
-    body: "Core monitoring, alerting via on-prem SMTP, and LDAP/AD authentication run fully disconnected. Optional cloud-dependent channels (Twilio SMS/voice, Slack, Teams webhooks, cloud OIDC) can be enabled at your discretion when external network access is available.",
+    body: "Core monitoring, alerting via on-prem SMTP, and LDAP/AD authentication run fully disconnected; world map tiles and address lookup need internet access. Optional cloud-dependent channels (Twilio SMS/voice, Slack, Teams webhooks, cloud OIDC) can be enabled at your discretion when external network access is available.",
     side: "right",
     // the OT cell, Levels 2-0
     anchor: [760, 630],
@@ -321,10 +321,12 @@ function Diagram() {
       <text x="822" y="682" fontSize="9" fill="#6b6b78" textAnchor="end">L0</text>
 
       {/* ---- Optional outbound integrations, below the boundary ---- */}
-      <path d="M600 732 L600 756" stroke="#ff9818" strokeOpacity=".7" strokeWidth="1.5" strokeDasharray="3 5" />
-      <rect x="440" y="756" width="320" height="50" rx="13" fill="rgba(255,152,24,.04)" stroke="rgba(255,152,24,.55)" strokeDasharray="4 5" />
-      <text x="600" y="777" fontSize="11.5" fill="#ffb04d" textAnchor="middle">Twilio, Slack, Teams, cloud OIDC</text>
-      <text x="600" y="794" fontSize="10.5" fill="#9d9da8" textAnchor="middle">only if you enable them</text>
+      <path d="M600 732 L600 744" stroke="#ff9818" strokeOpacity=".7" strokeWidth="1.5" strokeDasharray="3 5" />
+      <rect x="420" y="744" width="360" height="74" rx="13" fill="rgba(255,152,24,.04)" stroke="rgba(255,152,24,.55)" strokeDasharray="4 5" />
+      <text x="600" y="762" fontSize="11.5" fill="#ffb04d" textAnchor="middle">Twilio, Slack, Teams, cloud OIDC</text>
+      <text x="600" y="777" fontSize="10.5" fill="#9d9da8" textAnchor="middle">only if you enable them</text>
+      <text x="600" y="795" fontSize="9.5" fill="#9d9da8" textAnchor="middle">On by default: GitHub release check, map tiles,</text>
+      <text x="600" y="809" fontSize="9.5" fill="#9d9da8" textAnchor="middle">address lookup (the lookup can be turned off)</text>
     </svg>
   );
 }
