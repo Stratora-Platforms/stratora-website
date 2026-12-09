@@ -39,7 +39,7 @@ const PARAS: Para[] = [
   {
     lead: "License validation is fully offline.",
     body:
-      "The Ed25519-signed license file is verified against a public key embedded in the binary — no internet connection, no version-check, no telemetry.",
+      "The Ed25519-signed license file is verified against a public key embedded in the binary — no internet connection, no telemetry.",
   },
   {
     lead: "Built for the person on call at 2AM — not the person presenting dashboards in a meeting.",

@@ -42,8 +42,8 @@ const STATEMENTS: Statement[] = [
     anchor: [409, 232],
   },
   {
-    lead: "No telemetry, no version-check, no auto-update.",
-    body: "No analytics SDK, no telemetry endpoint, no auto-update check. The platform does not initiate outbound connections except to the integrations you explicitly configure (Twilio, Slack/Teams webhooks, OIDC IdP, SMTP relay).",
+    lead: "No telemetry, no auto-update.",
+    body: "No analytics SDK and no telemetry endpoint. The server connects out to the integrations you configure (Twilio, Slack/Teams webhooks, OIDC IdP, SMTP relay) and for three things of its own: a check of GitHub for new Stratora releases at start-up and hourly, OpenStreetMap map tiles fetched through the Stratora web server, and site address lookups sent to a public geocoding service, which you can turn off in settings.",
     side: "right",
     // the blocked link up to the vendor cloud
     anchor: [600, 128],
