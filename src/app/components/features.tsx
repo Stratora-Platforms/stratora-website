@@ -55,7 +55,7 @@ const FEATURES: Feature[] = [
   },
   {
     title: "Alerting + maintenance mode",
-    body: "Notify the right people via email, Microsoft Teams, Slack, SMS, and phone call. Acknowledge by SMS reply (Twilio in bidirectional or polling mode) or from the link in email and Teams, which opens your Stratora server once its external address is set; voice calls deliver spoken alert details. Add escalation chains, mute, and maintenance-aware suppression.",
+    body: "Notify the right people via email, Microsoft Teams, Slack, SMS, and phone call. Acknowledge by SMS reply (Twilio in bidirectional or polling mode), or from the link in email and Teams when the server's external address is set; voice calls deliver spoken alert details. Add escalation chains, mute, and maintenance-aware suppression.",
   },
   {
     title: "RBAC + LDAP/OIDC SSO authentication",
