@@ -72,7 +72,7 @@ function Collectors() {
         </span>
       ))}
       <span style={{ position: "absolute", left: 496, top: 262, fontSize: 11.5, color: "#9d9da8" }}>
-        SNMP · ping · HTTP/HTTPS · agent telemetry
+        SNMP · ping · HTTP/HTTPS
       </span>
     </div>
   );

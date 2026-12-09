@@ -264,7 +264,7 @@ function Diagram() {
       <rect x="512" y="450" width="176" height="48" rx="9" fill="#14141d" stroke="#22c55e" strokeWidth="1.3" />
       <Glyph name="collector" x={524} y={462} colour="#4ade80" size={24} />
       <text x="556" y="470" fontSize="10.5" fill="#c9c9d4">Stratora collector</text>
-      <text x="556" y="486" fontSize="8.5" fill="#4ade80">SNMP · ping · agent telemetry</text>
+      <text x="556" y="486" fontSize="8.5" fill="#4ade80">SNMP · ping</text>
       <path className="sc-flow" d="M600 450 L600 404" stroke="#22c55e" strokeWidth="1.6" fill="none" />
 
       {/* Levels 2-0 — the OT cell */}
