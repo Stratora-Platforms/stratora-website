@@ -456,8 +456,8 @@ export function SecurityCompliance() {
         </div>
 
         <p className="mx-auto mt-14 max-w-3xl text-center text-sm text-muted-foreground">
-          Stratora's audit pipeline supports SOC 2, HIPAA, and PCI-DSS retention requirements as part
-          of a broader compliance program.
+          Configurable data retention and real-time SIEM forwarding help meet SOC 2, HIPAA, and PCI-DSS
+          retention requirements as part of a broader compliance program.
         </p>
       </div>
     </section>
