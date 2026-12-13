@@ -24,9 +24,9 @@ export function ProofStrip() {
       >
         {[
           { label: '10-minute deployment', desc: 'Single MSI on Windows Server' },
-          { label: 'Auto-discovery — no config', desc: 'SNMP, agents, and ping' },
+          { label: 'Auto-discovery', desc: 'SNMP, agents, and ping' },
           { label: 'Dashboards instantly generated', desc: 'Built automatically from live data' },
-          { label: 'Alerting from day one', desc: 'Email, Teams, Slack, SMS, and voice' },
+          { label: 'Alerts from day one', desc: 'Notifications once you assign a team' },
         ].map((item) => (
           <div key={item.label} className="flex flex-col items-center gap-1">
             <span className="text-sm font-semibold text-foreground">{item.label}</span>

@@ -63,7 +63,7 @@ const STEPS = [
     n: "03",
     title: "Monitor",
     body:
-      "Dashboards, network topology maps, and alert routing are live from the start. See what's happening, get notified when it matters, and act before users notice.",
+      "Dashboards, network topology maps, and built-in alerts are live from the start. Assign escalation teams to your alerts to get notified when it matters, and act before users notice.",
   },
 ];
 
@@ -96,7 +96,7 @@ const BANNERS = [
     dot: "#8b5cf6",
   },
   {
-    text: "Dashboards generated · topology maps live · alert routing active",
+    text: "Dashboards generated · topology maps live · built-in alerts on",
     right: "monitoring",
     style: { background: "rgba(34,197,94,.08)", border: "1px solid rgba(34,197,94,.25)", color: "#bbf7d0" },
     dot: "#22c55e",
